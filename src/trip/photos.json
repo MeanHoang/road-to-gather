@@ -1,0 +1,234 @@
+{
+ "hagiang": [
+  {
+   "src": "/images/trip/hagiang-1.jpg",
+   "caption": "TP Hà Giang bên sông",
+   "author": "Idan Robbins",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:H%C3%A0_Giang_City.jpg"
+  }
+ ],
+ "tamson": [
+  {
+   "src": "/images/trip/tamson-2.jpg",
+   "caption": "Thị trấn Tam Sơn, Quản Bạ",
+   "author": "trungydang",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tt._Tam_S%C6%A1n,_Qu%E1%BA%A3n_B%E1%BA%A1,_H%C3%A0_Giang,_Vietnam_-_panoramio.jpg"
+  },
+  {
+   "src": "/images/trip/tamson-1.jpg",
+   "caption": "Thung lũng Tam Sơn",
+   "author": "NKSTTSSHNVN",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Th%E1%BB%8B_tr%E1%BA%A5n_Tam_S%C6%A1n_-_NKS.jpg"
+  }
+ ],
+ "yenminh": [
+  {
+   "src": "/images/trip/yenminh-1.jpg",
+   "caption": "Ruộng bậc thang ở Yên Minh (chụp mùa lúa, đầu tháng 1 sẽ khác)",
+   "author": "The original uploader was BacLuong at Vietnamese Wikipedia.",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Autumn_comes_on_TerraceField-YenMinh_HaGiang_Vietnam.jpg"
+  }
+ ],
+ "thamma": [
+  {
+   "src": "/images/trip/thamma-1.jpg",
+   "caption": "Dốc Thẩm Mã, tháng 2/2022",
+   "author": "NKSTTSSHNVN",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%E1%BB%91c_Th%E1%BA%A9m_M%C3%A3_2022_-_NKS.jpg"
+  },
+  {
+   "src": "/images/trip/thamma-2.jpg",
+   "caption": "Dốc Thẩm Mã",
+   "author": "NKSTTSSHNVN",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tham_Ma_pass_-_Dong_Van.jpg"
+  }
+ ],
+ "sungla": [
+  {
+   "src": "/images/trip/sungla-2.jpg",
+   "caption": "Đường làng và hàng rào đá ở Sủng Là",
+   "author": "trungydang",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:S%E1%BB%A7ng_L%C3%A0,_%C4%90%E1%BB%93ng_V%C4%83n,_H%C3%A0_Giang,_Vietnam_-_panoramio_(1).jpg"
+  },
+  {
+   "src": "/images/trip/sungla-1.jpg",
+   "caption": "Cánh đồng hoa ở Sủng Là (mùa hoa)",
+   "author": "trungydang",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:S%E1%BB%A7ng_L%C3%A0,_%C4%90%E1%BB%93ng_V%C4%83n,_H%C3%A0_Giang,_Vietnam_-_panoramio.jpg"
+  },
+  {
+   "src": "/images/trip/sungla-3.jpg",
+   "caption": "Thung lũng Sủng Là",
+   "author": "trungydang",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:S%E1%BB%A7ng_L%C3%A0,_%C4%90%E1%BB%93ng_V%C4%83n,_H%C3%A0_Giang,_Vietnam_-_panoramio_(2).jpg"
+  }
+ ],
+ "dongvan": [
+  {
+   "src": "/images/trip/dongvan-1.jpg",
+   "caption": "Phố cổ Đồng Văn (ban ngày)",
+   "author": "trungydang",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Khu_pho_co,_tt_Dong_van,_tinh_Hagiang_Vi%E1%BB%87t_Nam_-_panoramio.jpg"
+  },
+  {
+   "src": "/images/trip/dongvan-2.jpg",
+   "caption": "Quán cà phê Phố Cổ",
+   "author": "Vuong Tri Binh",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pho_Co_Coffee_in_Dong_Van.jpg"
+  },
+  {
+   "src": "/images/trip/dongvan-3.jpg",
+   "caption": "Chợ Đồng Văn",
+   "author": "Nghia Bui- Zonitrip",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ha_Giang_market-_Dong_Van_market.jpg"
+  }
+ ],
+ "lungcu": [
+  {
+   "src": "/images/trip/lungcu-1.jpg",
+   "caption": "Cột cờ Lũng Cú trong sương",
+   "author": "Vuong Tri Binh",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lung_Cu_flag_tower_of_Ha_Giang_in_2014_01.jpg"
+  },
+  {
+   "src": "/images/trip/lungcu-2.jpg",
+   "caption": "Lá cờ trên đỉnh cột",
+   "author": "Vuong Tri Binh",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lung_Cu_flag_tower_of_Ha_Giang_in_2014_03.jpg"
+  }
+ ],
+ "lolochai": [
+  {
+   "src": "/images/trip/lolochai-1.jpg",
+   "caption": "Bản Lô Lô Chải nhìn từ trên cao",
+   "author": "NKSTTSSHNVN",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:L%C3%B4_L%C3%B4_Ch%E1%BA%A3i_2022_-_NKS.jpg"
+  }
+ ],
+ "mapileng": [
+  {
+   "src": "/images/trip/mapileng-3.jpg",
+   "caption": "Nhìn xuống sông Nho Quế từ đèo",
+   "author": "Velvet",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ma_Pi_Leng_panorama.jpg"
+  },
+  {
+   "src": "/images/trip/mapileng-2.jpg",
+   "caption": "Đường đèo Mã Pí Lèng",
+   "author": "haithanh",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%A8o_M%C3%A3_P%C3%AC_L%C3%A8ng.jpg"
+  }
+ ],
+ "nhoque": [
+  {
+   "src": "/images/trip/nhoque-1.jpg",
+   "caption": "Sông Nho Quế, tháng 2/2022",
+   "author": "NKSTTSSHNVN",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:S%C3%B4ng_Nho_Qu%E1%BA%BF_2022_-_NKS.jpg"
+  }
+ ],
+ "caycodon": [
+  {
+   "src": "/images/trip/caycodon-2.jpg",
+   "caption": "Đường ở xã Cán Tỷ — KHÔNG phải ảnh cây cô đơn (chưa tìm được ảnh cây có giấy phép)",
+   "author": "trungydang",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%A1n_T%E1%BB%B7,_Qu%E1%BA%A3n_B%E1%BA%A1,_H%C3%A0_Giang,_Vietnam_-_panoramio_(2).jpg"
+  }
+ ],
+ "nuidoi": [
+  {
+   "src": "/images/trip/nuidoi-1.jpg",
+   "caption": "Núi Đôi Cô Tiên và ruộng Tam Sơn (mùa lúa)",
+   "author": "Lee Lio",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Quanba.jpg"
+  }
+ ],
+ "congtroi": [
+  {
+   "src": "/images/trip/nuidoi-1.jpg",
+   "caption": "Núi Đôi và thung lũng Tam Sơn nhìn từ trên cao",
+   "author": "Lee Lio",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Quanba.jpg"
+  },
+  {
+   "src": "/images/trip/congtroi-1.jpg",
+   "caption": "Đường 4C nhìn từ đỉnh dốc Bắc Sum, trên đường lên Cổng Trời",
+   "author": "The original uploader was Thái Nhi at Vietnamese Wikipedia.",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:DuonglencongtroiQuanBa.jpg"
+  }
+ ],
+ "dinhvuong": [
+  {
+   "src": "/images/trip/dinhvuong-1.jpg",
+   "caption": "Cổng vào dinh thự họ Vương",
+   "author": "Vuong Tri Binh",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ha_Giang_Hmong_King_palace_in_2014_01.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "src": "/images/trip/dinhvuong-2.jpg",
+   "caption": "Một căn phòng trong dinh",
+   "author": "Vuong Tri Binh",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ha_Giang_Hmong_King_palace_in_2014_18.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "src": "/images/trip/dinhvuong-3.jpg",
+   "caption": "Ảnh chân dung trưng bày trong dinh",
+   "author": "Vuong Tri Binh",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ha_Giang_Hmong_King_palace_in_2014_13.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ],
+ "phocao": [
+  {
+   "src": "/images/trip/phocao-1.jpg",
+   "caption": "Trung tâm Phố Cáo (ảnh năm 2006)",
+   "author": "BacLuong at Vietnamese Wikipedia",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Center_PhoCao-DongVan@HaGiang-2006.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "src": "/images/trip/phocao-2.jpg",
+   "caption": "Người dân đi chợ ở Phố Cáo (ảnh năm 2005)",
+   "author": "BacLuong at Vietnamese Wikipedia",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:To_Market_in_PhoCao_HaGiang_2005.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "src": "/images/trip/phocao-3.jpg",
+   "caption": "Ruộng và nhà ở Phố Cáo",
+   "author": "BacLuong at Vietnamese Wikipedia",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:SinkHole_@PhoCao_HaGiang_Vietnam.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

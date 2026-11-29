@@ -3,6 +3,10 @@
     {
       "source": "/tong-ket",
       "destination": "/index.html"
+    },
+    {
+      "source": "/lo-trinh",
+      "destination": "/index.html"
     }
   ]
 }

@@ -1,0 +1,82 @@
+{
+ "hagiang": [
+  {
+   "src": "/images/trip/ci-lungcu-4.jpg",
+   "caption": "Kiểu ảnh đoàn xe có cờ (chụp trên đường đi Lũng Cú)",
+   "author": "phswien",
+   "license": "CC by-nc-sa 2.0",
+   "page": "https://www.flickr.com/photos/14261684@N08/17638882201",
+   "source": "Flickr"
+  },
+  {
+   "src": "/images/trip/ci-hagiang-7.jpg",
+   "caption": "Ảnh đôi bạn với nền núi và ruộng ở Hà Giang",
+   "author": "fabulousfabs",
+   "license": "CC by-nc 2.0",
+   "page": "https://www.flickr.com/photos/14315427@N00/7267838924",
+   "source": "Flickr"
+  }
+ ],
+ "lungcu": [
+  {
+   "src": "/images/trip/ci-lungcu-1.jpg",
+   "caption": "Nhóm bạn áo cờ đỏ sao vàng cạnh xe",
+   "author": "phswien",
+   "license": "CC by-nc-sa 2.0",
+   "page": "https://www.flickr.com/photos/14261684@N08/17451119930",
+   "source": "Flickr"
+  },
+  {
+   "src": "/images/trip/ci-lungcu-6.jpg",
+   "caption": "Ngồi trên xe, giơ tay chào máy ảnh",
+   "author": "phswien",
+   "license": "CC by-nc-sa 2.0",
+   "page": "https://www.flickr.com/photos/14261684@N08/17016433504",
+   "source": "Flickr"
+  },
+  {
+   "src": "/images/trip/ci-lungcu-8.jpg",
+   "caption": "Chụp gần cả người và xe, cầm cờ",
+   "author": "phswien",
+   "license": "CC by-nc-sa 2.0",
+   "page": "https://www.flickr.com/photos/14261684@N08/17018580263",
+   "source": "Flickr"
+  },
+  {
+   "src": "/images/trip/ci-lungcu-4.jpg",
+   "caption": "Kiểu ảnh đoàn xe có cờ (chụp trên đường đi Lũng Cú)",
+   "author": "phswien",
+   "license": "CC by-nc-sa 2.0",
+   "page": "https://www.flickr.com/photos/14261684@N08/17638882201",
+   "source": "Flickr"
+  }
+ ],
+ "mapileng": [
+  {
+   "src": "/images/trip/ci-mapileng-2.jpg",
+   "caption": "Tạo dáng ở mép đường đèo, sông Nho Quế phía sau (ngồi phía trong, đừng ra sát vực)",
+   "author": "Ms Smile :)",
+   "license": "CC by-nc-sa 2.0",
+   "page": "https://www.flickr.com/photos/65857870@N00/3480699726",
+   "source": "Flickr"
+  },
+  {
+   "src": "/images/trip/ci-mapileng-5.jpg",
+   "caption": "Một người nhỏ giữa núi và mây, đứng sau lan can",
+   "author": "Peter Garnhum",
+   "license": "CC by-nc 2.0",
+   "page": "https://www.flickr.com/photos/94233847@N00/1384675643",
+   "source": "Flickr"
+  }
+ ],
+ "nhoque": [
+  {
+   "src": "/images/trip/ci-mapileng-2.jpg",
+   "caption": "Chụp từ trên đèo lấy dòng sông phía sau",
+   "author": "Ms Smile :)",
+   "license": "CC by-nc-sa 2.0",
+   "page": "https://www.flickr.com/photos/65857870@N00/3480699726",
+   "source": "Flickr"
+  }
+ ]
+}

@@ -24,6 +24,16 @@ Vite + React, lucide-react, Firebase Web SDK. Node 22. Các kiểm tra browser d
 - Quiz hỏi điểm đến, ngân sách, **phương tiện (xe khách / xe máy / linh hoạt)**, ngày bắt đầu/kết thúc và tên/lời nhắn/đồng ý chia sẻ (không email). Có kiểm tra đầu vào, trạng thái lỗi/đang gửi/thành công và lưu bản nháp khi reload.
 - Thiếu Firebase config: nút và thông báo ghi rõ **lưu trên máy, chưa gửi cho nhóm**. Không hiển thị số phiếu hoặc người tham gia giả.
 
+## Lộ trình Hà Giang chi tiết ()
+
+Nhóm đã chốt **Hà Giang, 10 người, 3 ngày 2 đêm**: xe khách đêm 31/12 tới TP Hà Giang, thuê xe máy đi TP Hà Giang → Yên Minh → Phố Cáo → Dinh họ Vương → Đồng Văn (đêm 1) → Lũng Cú → Lô Lô Chải → Mã Pí Lèng → Mèo Vạc → Yên Minh (đêm 2) → Quản Bạ → TP Hà Giang, xe đêm 03/01 về Hà Nội. Có ghé Phố Cáo và Dinh thự họ Vương; không đi thuyền Nho Quế; không còn chợ phiên Đồng Văn vì sáng Chủ nhật nhóm ở Yên Minh. Đoạn xe máy nới thêm 30 phút mỗi ~4 giờ chạy; xe khách không cộng đệm. Vị trí Cây cô đơn trên bản đồ là ước lượng.
+
+- Bản đồ toàn màn hình theo vòng **Hà Giang Loop** (kèm điểm sông Nho Quế chỉ để xem). Bấm một điểm để mở khung bên cạnh: ảnh, mô tả, địa chỉ, việc nên làm, giờ nên đến, vé và link Google Maps.
+- Dải ảnh xem trước gồm cả ảnh check-in thật giấy phép mở từ Flickr nếu có (`src/trip/checkin-photos.json`). Nhiều ảnh là CC BY-NC: chỉ dùng phi thương mại, phải giữ ghi công.
+- Nội dung ở `src/trip/details.js`; ảnh lấy từ Wikimedia Commons, tác giả và giấy phép ghi trong `src/trip/photos.json` và hiện dưới ảnh. Đường mới Cán Tỷ – Yên Minh lấy hình học OpenStreetMap (`src/trip/new-road.json`).
+- Dữ liệu: `src/trip/itinerary.js`. Giờ do `src/trip/schedule.js` tính từ số km trong `src/trip/routes.json`; đổi điểm dừng thì chạy `node scripts/build-route.mjs` (cần mạng, gọi OSRM).
+- Kiểm tra: `npm test` và `node tests/trip-browser.mjs` khi dev server đang chạy.
+
 ## Kế hoạch và giả định
 
 **Ba ngày vui chơi 01–03/01/2027, hai đêm lưu trú**, cộng thời gian đi xe khách: dự kiến khởi hành Hà Nội tối 31/12 và về Hà Nội ngày 04/01. Không gọi đây là toàn bộ hành trình chỉ kéo dài ba ngày. Lịch xe cụ thể cần xác nhận với nhà xe.

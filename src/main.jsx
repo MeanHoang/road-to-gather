@@ -4,6 +4,7 @@ import {ArrowUpRight,ArrowRight,ArrowLeft,ArrowDown,Mountain, Waves, MapPin,Cloc
 import {destinations,money,total,dateChoices,research,getDestination} from './data';
 import {isConnected,loadDraft,saveDraft,submitResponse,validateResponse} from './adapter';
 import OwnerPage from './OwnerPage';
+import TripPage from './TripPage';
 import DestinationScene from './CinematicJourney';
 import SceneDeck, {navigateScene} from './SceneDeck';
 import {OverviewScene,ItineraryScene,BudgetScene,ResearchScene} from './ContentScenes';
@@ -29,7 +30,7 @@ function App(){
  const next=()=>{const errors=[!answer.destination?'Chọn nơi bạn muốn đi nhé.':'',!answer.budget?'Chọn ngân sách phù hợp với bạn.':'',!answer.transport?'Chọn phương tiện bạn thích nhé.':'',!answer.startDate||!answer.endDate?'Chọn ngày bắt đầu và ngày kết thúc nhé.':answer.endDate<answer.startDate?'Ngày kết thúc phải từ ngày bắt đầu trở đi.':'']; if(errors[step]){setError(errors[step]);return;} setError('');setStep(step+1); requestAnimationFrame(()=>quizHead.current?.focus());};
  const submit=async e=>{e.preventDefault();const issue=validateResponse(answer);if(issue){setError(issue);return}setBusy(true);setError('');try{setResult(await submitResponse(answer,id.current));}catch(err){setError(isConnected?'Chưa gửi được tới Firestore. Câu trả lời vẫn ở đây, bạn thử lại nhé.':'Trình duyệt không cho lưu trên máy. Hãy cho phép bộ nhớ trang rồi thử lại.');}finally{setBusy(false)}};
  return <>
- <header><a className="brand" href="#"><span className="brand-icon"><Mountain size={23}/></span><span>road to<br/><b>gather.</b></span></a><nav className={menu?'open':''} aria-label="Điều hướng chính"><a onClick={()=>setMenu(false)} href="#destinations">Hai điểm đến</a><a onClick={()=>setMenu(false)} href="#journey">Lịch trình</a><a onClick={()=>setMenu(false)} href="#budget">Chi phí</a></nav><a className="nav-cta" href="#quiz">Mình chọn đi đâu <ArrowUpRight size={17}/></a><button className="menu-btn" aria-label={menu?'Đóng menu':'Mở menu'} aria-expanded={menu} onClick={()=>setMenu(!menu)}>{menu?<X/>:<Menu/>}</button></header>
+ <header><a className="brand" href="#"><span className="brand-icon"><Mountain size={23}/></span><span>road to<br/><b>gather.</b></span></a><nav className={menu?'open':''} aria-label="Điều hướng chính"><a onClick={()=>setMenu(false)} href="#destinations">Hai điểm đến</a><a onClick={()=>setMenu(false)} href="#journey">Lịch trình</a><a onClick={()=>setMenu(false)} href="#budget">Chi phí</a><a href="/lo-trinh">Lộ trình Hà Giang</a></nav><a className="nav-cta" href="#quiz">Mình chọn đi đâu <ArrowUpRight size={17}/></a><button className="menu-btn" aria-label={menu?'Đóng menu':'Mở menu'} aria-expanded={menu} onClick={()=>setMenu(!menu)}>{menu?<X/>:<Menu/>}</button></header>
  <SceneDeck onSceneChange={id=>{if(id==='hagiang'||id==='danang')selectPlace(id)}}>
  <section className={'hero '+place} aria-label="Cảm hứng chuyến đi">
  {welcome&&<div className="hero-welcome" aria-hidden="true"><span className="welcome-overline">ROAD TO GATHER · TẾT DƯƠNG LỊCH 2027</span><div className="welcome-sentence">{['Có nhau.','Mình đi đâu','cũng được.'].map((text,i)=><span key={text} style={{'--word-order':i}}>{text}</span>)}</div><span className="welcome-line"/></div>}
@@ -59,4 +60,5 @@ function App(){
  </>;
 }
 
-createRoot(document.getElementById('root')).render(location.pathname.replace(/\/$/,'')==='/tong-ket'?<OwnerPage/>:<App/>);
+const route=location.pathname.replace(/\/$/,'');
+createRoot(document.getElementById('root')).render(route==='/tong-ket'?<OwnerPage/>:route==='/lo-trinh'?<TripPage/>:<App/>);
