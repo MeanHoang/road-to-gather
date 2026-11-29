@@ -12,6 +12,7 @@ npm test
 npm run test:browser
 node tests/motion.mjs
 node tests/viewport-states.mjs
+npm run test:trip   # bản đồ /lo-trinh, cần dev server đang chạy
 ```
 
 Vite + React, lucide-react, Firebase Web SDK. Node 22. Các kiểm tra browser dùng Chrome cài trên máy (`channel: 'chrome'`). Preview: **http://localhost:5173/**, mở trong workspace Road to Gather ở Orca. Repository: https://github.com/MeanHoang/road-to-gather. Chưa deploy website.
