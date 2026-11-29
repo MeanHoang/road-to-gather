@@ -19,7 +19,7 @@ test('mọi điểm dừng có tọa độ, địa chỉ và mọi chặng có �
 test('đúng thứ tự lộ trình nhóm chọn', () => {
   const has = (id, seq) => { let k = 0; for (const i of day(id).items) if (i.place === seq[k]) k++; assert.equal(k, seq.length, id); };
   has('d1', ['hagiang', 'yenminh', 'thamma', 'phocao', 'sungla', 'dinhvuong', 'dongvan']);
-  has('d2', ['dongvan', 'lungcu', 'lolochai', 'mapileng', 'meovac', 'yenminh']);
+  has('d2', ['dongvan', 'lungcu', 'lolochai', 'dongvan', 'yenminh']);
   has('d3', ['yenminh', 'caycodon', 'nuidoi', 'congtroi', 'hagiang', 'hanoi']);
 });
 test('thời gian tăng dần trong từng ngày', () => {

@@ -26,12 +26,10 @@ function simplify(points, tol) {
   return points.filter((_, i) => keep[i]);
 }
 
-// Điểm ép đường đi qua (không phải điểm dừng): về Yên Minh theo ĐT176 qua Mậu Duệ để vòng loop không quay ngược qua Đồng Văn.
-const VIA = {'meovac>yenminh': [[23.0655917, 105.2377382]]};
 const out = {};
 for (const [key, [a, b]] of pairs) {
   const A = places[a], B = places[b];
-  const url = `https://router.project-osrm.org/route/v1/driving/${[[A.lat, A.lon], ...(VIA[key] || []), [B.lat, B.lon]].map(([la, lo]) => `${lo},${la}`).join(';')}?overview=full&geometries=geojson`;
+  const url = `https://router.project-osrm.org/route/v1/driving/${[[A.lat, A.lon], [B.lat, B.lon]].map(([la, lo]) => `${lo},${la}`).join(';')}?overview=full&geometries=geojson`;
   let data;
   for (let attempt = 0; attempt < 4; attempt++) {
     try { const res = await fetch(url, {headers: {'User-Agent': 'trip-planner-route-builder/1.0'}}); data = await res.json(); if (data.code === 'Ok') break; } catch {}

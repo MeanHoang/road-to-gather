@@ -27,9 +27,9 @@ Vite + React, lucide-react, Firebase Web SDK. Node 22. Các kiểm tra browser d
 
 ## Lộ trình Hà Giang chi tiết ()
 
-Nhóm đã chốt **Hà Giang, 10 người, 3 ngày 2 đêm**: xe khách đêm 31/12 tới TP Hà Giang, thuê xe máy đi TP Hà Giang → Yên Minh → Phố Cáo → Dinh họ Vương → Đồng Văn (đêm 1) → Lũng Cú → Lô Lô Chải → Mã Pí Lèng → Mèo Vạc → Yên Minh (đêm 2) → Quản Bạ → TP Hà Giang, xe đêm 03/01 về Hà Nội. Có ghé Phố Cáo và Dinh thự họ Vương; không đi thuyền Nho Quế; không còn chợ phiên Đồng Văn vì sáng Chủ nhật nhóm ở Yên Minh. Đoạn xe máy nới thêm 30 phút mỗi ~4 giờ chạy; xe khách không cộng đệm. Vị trí Cây cô đơn trên bản đồ là ước lượng.
+Nhóm đã chốt **Hà Giang, 10 người, 3 ngày 2 đêm**: xe khách đêm 31/12 tới TP Hà Giang, thuê xe máy đi TP Hà Giang → Yên Minh → Phố Cáo → Dinh họ Vương → Đồng Văn (đêm 1) → Lũng Cú → Lô Lô Chải → Đồng Văn → Yên Minh (đêm 2) → Quản Bạ → TP Hà Giang, xe đêm 03/01 về Hà Nội. Có ghé Phố Cáo và Dinh thự họ Vương; không đi thuyền Nho Quế; không còn chợ phiên Đồng Văn vì sáng Chủ nhật nhóm ở Yên Minh. Đoạn xe máy nới thêm 30 phút mỗi ~4 giờ chạy; xe khách không cộng đệm. Vị trí Cây cô đơn trên bản đồ là ước lượng.
 
-- Bản đồ toàn màn hình theo vòng **Hà Giang Loop** (kèm điểm sông Nho Quế chỉ để xem). Bấm một điểm để mở khung bên cạnh: ảnh, mô tả, địa chỉ, việc nên làm, giờ nên đến, vé và link Google Maps.
+- Bản đồ toàn màn hình theo vòng **Hà Giang Loop** (Mã Pí Lèng, sông Nho Quế, Mèo Vạc chỉ để xem; đoạn đi lại đường cũ vẽ nét đứt). Bấm một điểm để mở khung bên cạnh: ảnh, mô tả, địa chỉ, việc nên làm, giờ nên đến, vé và link Google Maps.
 - Dải ảnh xem trước gồm cả ảnh check-in thật giấy phép mở từ Flickr nếu có (`src/trip/checkin-photos.json`). Nhiều ảnh là CC BY-NC: chỉ dùng phi thương mại, phải giữ ghi công.
 - Nội dung ở `src/trip/details.js`; ảnh lấy từ Wikimedia Commons, tác giả và giấy phép ghi trong `src/trip/photos.json` và hiện dưới ảnh. Đường mới Cán Tỷ – Yên Minh lấy hình học OpenStreetMap (`src/trip/new-road.json`).
 - Dữ liệu: `src/trip/itinerary.js`. Giờ do `src/trip/schedule.js` tính từ số km trong `src/trip/routes.json`; đổi điểm dừng thì chạy `node scripts/build-route.mjs` (cần mạng, gọi OSRM).

@@ -42,8 +42,8 @@ export const details = {
   },
   dongvan: {
     what: 'Phố cổ với nhà tường đất, mái ngói âm dương. Đẹp nhất về đêm khi đèn lồng đỏ được thắp lên.',
-    todo: ['Dạo phố đèn lồng, uống cà phê, ăn tối.', 'Ghé chợ đêm (một nguồn ghi mở 18:00–22:00).'],
-    when: 'Tối ngày 1, khoảng 19:30–21:00. Chợ phiên chỉ họp sáng Chủ nhật nên chuyến này không trúng.',
+    todo: ['Dạo phố đèn lồng, uống cà phê, ăn tối.', 'Ghé chợ đêm (một nguồn ghi mở 18:00–22:00).', 'Trưa ngày 2: quay về ăn trưa trước khi đi Yên Minh.'],
+    when: 'Tối ngày 1, khoảng 19:30–21:00; ghé lại ăn trưa ngày 2. Chợ phiên chỉ họp sáng Chủ nhật nên chuyến này không trúng.',
     ticket: 'Dạo phố miễn phí.',
   },
   lungcu: {
@@ -60,19 +60,19 @@ export const details = {
   mapileng: {
     what: 'Điểm dừng và quán cà phê trên đèo Mã Pí Lèng, nhìn xuống hẻm vực và sông Nho Quế.',
     todo: ['Ngắm đèo, chụp ảnh nhóm.', 'Ăn nhẹ, uống cà phê.'],
-    when: 'Trưa ngày 2, lúc nắng lên thường nhìn rõ sông hơn; khoảng 1 giờ.',
+    when: 'Không nằm trong lịch đã chốt. Nếu ghé: đi từ Đồng Văn khoảng 11 km mỗi chiều, trưa nắng thường nhìn rõ sông.',
     ticket: 'Khoảng 30.000đ/vé, combo kèm nước khoảng 60.000đ. Ngắm từ lề đường thì miễn phí.',
     tip: 'Đường đèo hẹp, nhiều khúc khuất: giữ làn phải, không vượt trên cua.',
   },
   nhoque: {
     what: 'Sông màu xanh chảy dưới đáy hẻm vực Mã Pí Lèng; bến thuyền Tu Sản là nơi lên thuyền đi dọc hẻm.',
-    todo: ['Nhóm KHÔNG đi thuyền: ngắm sông từ trên đèo.', 'Điểm này đặt trên bản đồ để biết vị trí.'],
-    when: 'Ngắm từ đèo vào trưa ngày 2. Nếu đổi ý đi thuyền, cần thêm khoảng 1,5–2 giờ và sẽ về Yên Minh khi trời tối.',
+    todo: ['Nhóm không ghé sông và không đi thuyền.', 'Điểm này đặt trên bản đồ để biết vị trí.'],
+    when: 'Không nằm trong lịch đã chốt. Nếu đổi ý đi thuyền, cần thêm đường tới bến và khoảng 1,5–2 giờ, dễ về Yên Minh khi trời tối.',
   },
   meovac: {
-    what: 'Thị trấn phía đông của vòng loop. Từ đây rẽ ĐT176 qua Lũng Phìn, Mậu Duệ để về Yên Minh mà không quay lại Đồng Văn.',
-    todo: ['Đổ xăng, mua nước.', 'Đi tiếp về Yên Minh theo ĐT176, còn khoảng 49 km.'],
-    when: 'Đầu giờ chiều ngày 2; không dừng lâu để về trước khi tối.',
+    what: 'Thị trấn phía đông cao nguyên đá, bên kia đèo Mã Pí Lèng tính từ Đồng Văn. Từ đây có ĐT176 qua Lũng Phìn, Mậu Duệ về Yên Minh.',
+    todo: ['Điểm này đặt trên bản đồ để biết vị trí.'],
+    when: 'Không nằm trong lịch đã chốt.',
   },
   caycodon: {
     what: 'Cây cổ thụ đứng một mình bên đường mới Cán Tỷ – Yên Minh, điểm nghỉ chân và chụp ảnh.',

@@ -1,4 +1,4 @@
-// Lộ trình Hà Giang 3 ngày 2 đêm cho 10 người (nhóm đã chọn): TP Hà Giang → Yên Minh → Đồng Văn → Lũng Cú → Lô Lô Chải → Mã Pí Lèng → Yên Minh → TP Hà Giang.
+// Lộ trình Hà Giang 3 ngày 2 đêm cho 10 người (nhóm đã chọn): TP Hà Giang → Yên Minh → Đồng Văn → Lũng Cú → Lô Lô Chải → Đồng Văn → Yên Minh → TP Hà Giang.
 // Đi và về Hà Nội bằng xe khách đêm; xe máy thuê tại TP Hà Giang.
 // Tọa độ và địa chỉ lấy từ OpenStreetMap — vị trí ước lượng, kiểm tra lại trên Google Maps trước khi đi.
 // Giờ từng chặng KHÔNG gõ tay: schedule.js tính từ số km (routes.json). Phần "nới 30 phút/4 giờ" chỉ áp dụng cho xe máy.
@@ -23,7 +23,7 @@ export const places = {
 
 // Điểm chỉ hiện trên bản đồ để xem, không nằm trong lộ trình.
 places.meovac = {name: 'Mèo Vạc', lat: 23.1633187, lon: 105.410444, address: 'Thị trấn Mèo Vạc, trên quốc lộ 4C'};
-export const extras = ['nhoque'];
+export const extras = ['mapileng', 'nhoque', 'meovac'];
 places.nhoque = {name: 'Sông Nho Quế · bến Tu Sản', lat: 23.2308823, lon: 105.4266205, address: 'Khu bến thuyền Tu Sản, dưới đèo Mã Pí Lèng'};
 
 // Tốc độ trung bình ước tính (km/h) của xe máy chở 2 người trên đường đèo.
@@ -74,20 +74,18 @@ export const days = [
   },
   {
     id: 'd2', label: 'Ngày 2', date: '2027-01-02', weekday: 'Thứ Bảy', color: '#2f7d6d',
-    title: 'Đồng Văn → Lũng Cú → Lô Lô Chải → Mã Pí Lèng → Mèo Vạc → Yên Minh', start: '06:45', sleep: 'Yên Minh',
-    summary: 'Lên cực Bắc buổi sáng, trưa ngắm sông Nho Quế từ đèo Mã Pí Lèng, chiều về Yên Minh nghỉ.',
+    title: 'Đồng Văn → Lũng Cú → Lô Lô Chải → Đồng Văn → Yên Minh', start: '06:45', sleep: 'Yên Minh',
+    summary: 'Lên cực Bắc buổi sáng, quay về Đồng Văn ăn trưa, chiều theo quốc lộ 4C về Yên Minh nghỉ.',
     stops: [
       {place: 'dongvan', role: 'start', stay: 0, title: 'Ăn sáng · trả phòng · xuất phát', what: ['Ăn sáng, buộc balo chắc chắn, xuất phát 07:00.']},
       {place: 'lungcu', role: 'sight', stay: 70, pace: 'mountain', title: 'Cột cờ Lũng Cú',
         what: ['Leo bậc thang lên cột cờ, ngắm biên giới, chụp ảnh.'], ticket: 'Khoảng 25.000–40.000đ/người (các nguồn ghi khác nhau).'},
       {place: 'lolochai', role: 'sight', stay: 60, pace: 'mountain', title: 'Bản Lô Lô Chải',
         what: ['Đi bộ trong bản, chụp nhà trình tường, uống cà phê. Hỏi ý người dân trước khi chụp.']},
-      {place: 'mapileng', role: 'meal', stay: 70, pace: 'mountain', title: 'Mã Pí Lèng Panorama · ăn trưa, ngắm sông',
-        what: ['Ngắm đèo và sông Nho Quế từ trên cao (không đi thuyền).', 'Ăn trưa hoặc ăn nhẹ, uống cà phê; chặng này qua lại Đồng Văn nên có thể ăn trưa ở đó nếu quán trên đèo ít món.'],
-        ticket: 'Khoảng 30.000đ/vé, combo kèm nước khoảng 60.000đ.'},
-      {place: 'meovac', role: 'rest', stay: 0, pace: 'mountain', title: 'Qua Mèo Vạc', what: ['Đổ xăng rồi đi tiếp về Yên Minh theo ĐT176 qua Lũng Phìn, Mậu Duệ, khép vòng loop.']},
-      {place: 'yenminh', role: 'stay', stay: 0, pace: 'mountain', title: 'Yên Minh · nghỉ đêm',
-        what: ['Nhận phòng, ăn tối cả nhóm, ngủ sớm.'], tip: 'Đặt trước phòng cho 10 người ở Yên Minh. Nếu trễ giờ ở điểm trước, rút bớt thời gian ở Panorama.'},
+      {place: 'dongvan', role: 'meal', stay: 60, pace: 'mountain', title: 'Quay về Đồng Văn · ăn trưa',
+        what: ['Ăn trưa cả nhóm ở Đồng Văn, đổ xăng trước khi đi tiếp.']},
+      {place: 'yenminh', role: 'stay', stay: 0, pace: 'mountain', retrace: true, title: 'Yên Minh · nghỉ đêm',
+        what: ['Về theo quốc lộ 4C qua Sà Phìn, Phố Cáo (đường đã đi ngày 1).', 'Nhận phòng, ăn tối cả nhóm, ngủ sớm.'], tip: 'Đặt trước phòng cho 10 người ở Yên Minh.'},
     ],
   },
   {

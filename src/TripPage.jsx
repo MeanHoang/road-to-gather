@@ -67,13 +67,13 @@ export default function TripPage() {
     const bounds = [], pins = new Map();
     list.forEach(d => d.items.forEach(i => {
       if (i.leg && !(loop && i.coach)) {
-        L.polyline(i.leg.points, {color: d.color, weight: 5, opacity: i.leg.coach ? .55 : .9, dashArray: i.leg.coach ? '2 10' : null})
+        L.polyline(i.leg.points, {color: d.color, weight: 5, opacity: i.leg.coach ? .55 : .9, dashArray: i.leg.coach ? '2 10' : loop && i.retrace ? '10 12' : null /* nét đứt: đi lại đường cũ, để lộ màu ngày trước */})
           .bindTooltip(`${d.label}: ${Math.round(i.leg.km)} km${i.leg.coach ? ' (xe khách)' : ''}`, {sticky: true}).addTo(layer.current);
         if (!i.coach || coachOnly) bounds.push(...i.leg.points);
       }
       if (i.place !== 'hanoi' && !pins.has(i.place)) pins.set(i.place, d.color);
     }));
-    if (loop || tab === 'd2') extras.forEach(id => pins.set(id, '#1c7fb8'));
+    if (loop) extras.forEach(id => pins.set(id, '#1c7fb8'));
     let n = 0;
     pins.forEach((color, id) => {
       const p = places[id], side = labelSide[id] || 'right', extra = extras.includes(id);
