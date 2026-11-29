@@ -1,6 +1,6 @@
 # Road to Gather — Mình đi đâu tiếp?
 
-Trang tiếng Việt giúp nhóm bạn khám phá Hà Giang / Đà Nẵng dịp **Tết Dương lịch 2027**, xem kế hoạch, chi phí và trả lời khảo sát. Không yêu cầu đăng nhập, có trang tổng kết tại `/tong-ket` không cần khóa truy cập, không có chat AI.
+Trang tiếng Việt giúp nhóm bạn khám phá Hà Giang / Đà Nẵng dịp **Tết Dương lịch 2027**, xem kế hoạch, chi phí và trả lời khảo sát. Không yêu cầu đăng nhập, có trang tổng kết tại `/tong-ket` không cần khóa truy cập, không có chat AI. Bản đồ vòng Hà Giang Loop của nhóm ở `/lo-trinh`.
 
 ## Chạy local
 
